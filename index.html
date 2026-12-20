@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Relationship guidance, coaching plans, and family support from Parivar Sandhi Point."
+    />
+    <meta name="theme-color" content="#f4f4f4" />
+    <title>Parivar Sandhi Point — Relationship guidance</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <section class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-motto">
+      <div class="welcome-frame">
+        <div class="welcome-content">
+          <div class="welcome-logo">
+            <img src="assets/parivar-sandhi-logo.png" alt="Parivar Sandhi Point" />
+          </div>
+          <div class="welcome-message">
+            <p class="welcome-kicker"><span></span> A NEW WAY FORWARD</p>
+            <h1 id="welcome-motto">
+              <span>Together<span class="motto-dots">...</span></span>
+              <span>Forever<span class="motto-dots">...</span></span>
+              <span>Better<span class="motto-dots">...</span></span>
+            </h1>
+            <p class="welcome-hindi">Rishtey tutne ke liye nahi,<br />judne ke liye hote hain.</p>
+            <p class="welcome-description">A thoughtful space for better conversations, stronger relationships, and happier families.</p>
+            <button class="welcome-cta" id="enter-dashboard">
+              <span>Explore the dashboard</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10h13m-5-5 5 5-5 5" /></svg>
+            </button>
+            <p class="welcome-signoff">LISTEN <span>·</span> UNDERSTAND <span>·</span> RESOLVE</p>
+          </div>
+        </div>
+        <div class="welcome-bottomline">
+          <span>TOGETHER, ONE CONVERSATION AT A TIME</span>
+          <span>EST. WITH CARE <i>✳</i></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-shell" hidden>
+      <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#" data-view-link="home" aria-label="Parivar Sandhi Point dashboard">
+          <img class="brand-logo" src="assets/parivar-sandhi-logo.png" alt="Parivar Sandhi Point" />
+          <span class="brand-copy">
+            <strong>RELATIONSHIP GUIDANCE</strong>
+            <span>COUPLES &amp; FAMILIES</span>
+          </span>
+        </a>
+
+        <div class="sidebar-label">PARIVAR SANDHI POINT</div>
+        <nav class="nav-list">
+          <button class="nav-item is-active" data-view="home" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
+            <span>Dashboard</span>
+          </button>
+          <button class="nav-item" data-view="plans">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" /><path d="M3.5 10h17M8 15h3m3 0h2" /></svg>
+            <span>Plans</span>
+          </button>
+          <button class="nav-item" data-view="appointment">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6z" /><path d="M14 3.5v5h4M9 13h6m-6 3.5h6" /></svg>
+            <span>Book an appointment</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-note">
+          <span class="note-icon" aria-hidden="true">✳</span>
+          <p>Small, honest conversations can open a new way forward.</p>
+          <span class="note-caption">ONE STEP AT A TIME</span>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">PS</div>
+            <div class="profile-copy">
+              <strong>Parivar Sandhi Point</strong>
+              <span>Relationship guidance</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <a class="topbar-brand" href="#" data-view-link="home" aria-label="Parivar Sandhi Point dashboard">
+            <img src="assets/parivar-sandhi-logo.png" alt="" />
+          </a>
+          <div class="breadcrumb"><span>PARIVAR SANDHI POINT</span><span class="breadcrumb-slash">/</span><strong id="page-label">DASHBOARD</strong></div>
+          <div class="topbar-right">
+            <span class="privacy-chip"><span class="privacy-dot"></span> Guidance for every family</span>
+            <button class="icon-button" data-view-link="appointment" aria-label="Book an appointment" title="Book an appointment">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="page-wrap">
+          <section class="page-view is-visible" id="view-home" aria-labelledby="welcome-title">
+            <div class="welcome-row">
+              <div>
+                <p class="eyebrow"><span class="eyebrow-line"></span> RELATIONSHIP GUIDANCE, AT YOUR PACE</p>
+                <h1 id="welcome-title" tabindex="-1">Make room for<br /><em>understanding.</em></h1>
+                <p class="welcome-copy">A calm place to find support, choose your next step, and keep track of your sessions.</p>
+              </div>
+            </div>
+
+            <section class="hero-card" aria-label="Welcome to Parivar Sandhi">
+              <div class="hero-copy">
+                <p class="hero-kicker dashboard-motto"><span class="hero-kicker-dot"></span> Together... Forever... Better...</p>
+                <h2>Rishtey judne<br />ke liye hote hain.</h2>
+                <p>Thoughtful guidance for better conversations and stronger relationships.</p>
+                <button class="button button-light" data-view-link="plans">
+                  Explore session plans
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+                </button>
+              </div>
+              <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit-core"><span>PS</span></div>
+                <span class="art-caption art-caption-top">A LITTLE CLOSER</span>
+                <span class="art-caption art-caption-bottom">TOGETHERWISE</span>
+                <span class="art-spark art-spark-one">✳</span>
+                <span class="art-spark art-spark-two">·</span>
+              </div>
+            </section>
+
+            <section class="dashboard-section" aria-labelledby="dashboard-actions-title">
+              <div class="section-heading">
+              <div>
+                  <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT STEP</p>
+                  <h2 class="section-title" id="dashboard-actions-title">Support, made simple.</h2>
+                </div>
+              </div>
+              <div class="dashboard-actions">
+                <article class="dashboard-action">
+                  <span class="card-label">BOOK AN APPOINTMENT</span>
+                  <div>
+                    <h3>Choose a time that works.</h3>
+                    <p>See live availability and choose a 35-minute session plan.</p>
+                  </div>
+                  <button class="button button-dark" data-view-link="appointment">Book an appointment <span aria-hidden="true">→</span></button>
+                </article>
+                <article class="dashboard-action">
+                  <span class="card-label">YOUR SESSIONS</span>
+                  <div>
+                    <h3>Check your progress.</h3>
+                    <p>Use your booking reference and email to see your status and sessions remaining.</p>
+                  </div>
+                  <button class="button button-outline" data-view-link="appointment" data-booking-mode="lookup">Check appointment <span aria-hidden="true">→</span></button>
+                </article>
+              </div>
+            </section>
+
+            <section class="journey-section" aria-labelledby="journey-title">
+              <div class="section-heading section-heading-compact">
+                <div>
+                  <p class="eyebrow"><span class="eyebrow-line"></span> YOUR COACHING JOURNEY</p>
+                  <h2 class="section-title" id="journey-title">Three steps, at your pace.</h2>
+                </div>
+                <span class="small-note">35 MINUTES PER SESSION</span>
+              </div>
+              <ol class="journey-steps">
+                <li><span class="journey-number">01</span><div><h3>Share</h3><p>Tell us what support you need.</p></div></li>
+                <li><span class="journey-number">02</span><div><h3>Choose</h3><p>Select an open time and session plan.</p></div></li>
+                <li><span class="journey-number">03</span><div><h3>Confirm</h3><p>We verify payment before confirming.</p></div></li>
+              </ol>
+            </section>
+          </section>
+
+          <section class="page-view" id="view-plans" aria-labelledby="plans-title" hidden>
+            <div class="inner-page-heading">
+              <p class="eyebrow"><span class="eyebrow-line"></span> CLEAR OPTIONS, CONFIRMED BEFORE BOOKING</p>
+              <h1 id="plans-title">Coaching <em>plans.</em></h1>
+              <p>Choose a session package that suits the support needed. Each session is 35 minutes. Payment is verified before an appointment is confirmed.</p>
+            </div>
+            <div class="plan-grid plans-page-grid">
+              <article class="plan-card">
+                <div class="plan-top"><span class="plan-name">A FIRST STEP</span><span class="plan-count">03 SESSIONS</span></div>
+                <div class="plan-price"><span>₹</span>2,799</div>
+                <p>A place to begin, reflect, and find a way forward.</p>
+                <button class="button button-outline" data-view-link="appointment">Book this plan <span aria-hidden="true">→</span></button>
+              </article>
+              <article class="plan-card plan-featured">
+                <div class="plan-ribbon">FIVE SESSION PACKAGE</div>
+                <div class="plan-top"><span class="plan-name">KEEP THE CONVERSATION GOING</span><span class="plan-count">05 SESSIONS</span></div>
+                <div class="plan-price"><span>₹</span>4,199 <small>₹4,599</small></div>
+                <p>More time to practice new ways of listening and connecting.</p>
+                <button class="button button-light-outline" data-view-link="appointment">Book this plan <span aria-hidden="true">→</span></button>
+              </article>
+              <article class="plan-card">
+                <div class="plan-top"><span class="plan-name">BUILD ON YOUR PROGRESS</span><span class="plan-count">07 SESSIONS</span></div>
+                <div class="plan-price"><span>₹</span>5,899 <small>₹6,399</small></div>
+                <p>A steady, supported path for deeper relationship work.</p>
+                <button class="button button-outline" data-view-link="appointment">Book this plan <span aria-hidden="true">→</span></button>
+              </article>
+            </div>
+            <p class="pricing-note">The displayed package prices are the total amounts; there is no additional registration fee. Payment is verified before an appointment is confirmed.</p>
+            <div class="plan-next-step">
+              <div><span class="card-label">READY TO BOOK?</span><p>Choose an open appointment slot and your session package.</p></div>
+              <button class="button button-dark" data-view-link="appointment">Book an appointment <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <section class="page-view" id="view-appointment" aria-labelledby="appointment-title" hidden>
+            <div class="inner-page-heading">
+              <p class="eyebrow"><span class="eyebrow-line"></span> OPEN TIMES, VERIFIED PAYMENTS</p>
+              <h1 id="appointment-title">Book an <em>appointment.</em></h1>
+              <p>Choose an open 35-minute slot, select a session plan, and submit your UPI transaction reference. Your appointment is confirmed after payment verification.</p>
+            </div>
+            <div class="booking-layout">
+              <div class="booking-app-panel">
+                <iframe
+                  class="booking-app-frame"
+                  id="booking-app-frame"
+                  title="Appointment booking and session status"
+                  data-endpoint="https://script.google.com/macros/s/AKfycbwWzKBxk3sNIB0WxU-xu7HtZDokHiv0rANpfcv5-3yOkqm-jLrP_Yydr0B45-74iiKGSQ/exec"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  hidden
+                ></iframe>
+                <p class="booking-app-fallback" id="booking-app-fallback">The appointment portal is being connected. Please check back soon.</p>
+              </div>
+              <aside class="booking-payment-aside">
+                <span class="card-label">PAY SECURELY BY UPI</span>
+                <h2>Scan to pay</h2>
+                <img class="payment-qr" src="assets/payment-qr.svg" alt="UPI payment QR for Parivar Sandhi Point" />
+                <p>Enter the exact plan amount shown in the booking form. There is no additional registration fee.</p>
+                <div class="upi-details"><span>UPI ID</span><code>vaibhav001verma@okicii</code></div>
+                <p class="booking-payment-note">Payment is checked manually. The selected slot remains pending until it is verified.</p>
+                <p class="booking-intake-link">For additional relationship context, <a href="https://docs.google.com/forms/d/e/1FAIpQLScq9ggH4VXr_t9Us-MMw5HeIfAG9_uXA-I7TcuFmk83cO9N5w/viewform?usp=header" target="_blank" rel="noopener noreferrer">complete the intake form</a>.</p>
+              </aside>
+            </div>
+          </section>
+
+          <footer class="site-footer">
+            <a class="footer-brand" href="#" data-view-link="home" aria-label="Back to dashboard">PARIVAR SANDHI POINT <span>·</span> RELATIONSHIP GUIDANCE</a>
+            <span>Coaching is not therapy, legal advice, or a guarantee of relationship outcomes.</span>
+            <button class="footer-link" data-view-link="appointment">Book an appointment ↗</button>
+          </footer>
+        </div>
+      </main>
+    </div>
+
+  </body>
+</html>
