@@ -218,16 +218,20 @@
               <p>Choose an open 35-minute slot, select a session plan, and submit your UPI transaction reference. Your appointment is confirmed after payment verification.</p>
             </div>
             <div class="booking-layout">
-              <div class="booking-app-panel">
-                <iframe
-                  class="booking-app-frame"
-                  id="booking-app-frame"
-                  title="Appointment booking and session status"
-                  data-endpoint="https://script.google.com/macros/s/AKfycbwWzKBxk3sNIB0WxU-xu7HtZDokHiv0rANpfcv5-3yOkqm-jLrP_Yydr0B45-74iiKGSQ/exec"
-                  loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  hidden
-                ></iframe>
+              <div class="booking-app-panel">    
+              <iframe
+                class="booking-app-frame"
+                id="booking-app-frame"
+                title="Appointment booking and session status"
+                data-endpoint="https://script.google.com/macros/s/AKfycbwWzKBxk3sNIB0WxU-xu7HtZDokHiv0rANpfcv5-3yOkqm-jLrP_Yydr0B45-74iiKGSQ/exec"
+                loading="eager"
+                fetchpriority="high"
+                referrerpolicy="strict-origin-when-cross-origin"
+                hidden
+              ></iframe>
+              <p class="booking-app-fallback" id="booking-app-fallback" role="status" aria-live="polite">
+                Preparing your appointment portal…
+              </p>
                 <p class="booking-app-fallback" id="booking-app-fallback">The appointment portal is being connected. Please check back soon.</p>
               </div>
               <aside class="booking-payment-aside">
