@@ -1,0 +1,93 @@
+<!-- Add the following nav buttons inside the existing .nav-list -->
+<button class="nav-item" data-view="services"><span>Services & About</span></button>
+<button class="nav-item" data-view="registration"><span>Registration</span></button>
+<button class="nav-item" data-view="policies"><span>Policies & Terms</span></button>
+
+<!-- Add these three sections inside .page-wrap, before the existing footer -->
+<section class="page-view" id="view-services" aria-labelledby="services-title" hidden>
+  <div class="inner-page-heading">
+    <p class="eyebrow"><span class="eyebrow-line"></span> LISTEN · UNDERSTAND · RESOLVE</p>
+    <h1 id="services-title">A better way to <em>move forward.</em></h1>
+    <p>Welcome to married-life coaching. We provide guidance, support and consultation to individuals and couples facing marital, family and relationship-related challenges.</p>
+  </div>
+  <div class="doc-card-grid">
+    <article class="doc-card"><h2>What we help with</h2><ul><li>Husband and wife relationship guidance</li><li>Marriage and family-life coaching</li><li>Communication and conflict-resolution sessions</li><li>Pre-marital and post-marital guidance</li><li>Mutual understanding and relationship-improvement sessions</li><li>Online consultations, where available</li></ul></article>
+    <article class="doc-card"><h2>Our approach</h2><p>Rishtey tutne ke liye nahi, judne ke liye hote hain.</p><p>Jahan vivad khatam, vahan rishton ki nayi shuruaat.</p><p>Save relationships, build happiness.</p><p>Disputes to discussions, conflicts to connections.</p><p>Reconnect hearts, restore relationships. Together we heal, together we grow.</p></article>
+  </div>
+  <div class="doc-card"><h2>Our promise and limitations</h2><p>Coaching aims to support better communication, understanding and relationship skills. No reconciliation, marriage restoration, settlement or particular outcome is guaranteed. The decision to continue, change or end a relationship remains with the people concerned. Participation must be voluntary; nobody should be pressured into a session.</p><p>Coaching is not therapy and does not replace legal advice, medical treatment, psychiatric care or professional mental-health treatment. Where appropriate, clients may be encouraged to consult qualified lawyers, doctors or mental-health professionals. In situations involving domestic violence, threats, abuse, coercion or immediate danger, safety comes first and appropriate authorities or qualified professionals may be needed instead of joint coaching.</p></div>
+</section>
+
+<section class="page-view" id="view-registration" aria-labelledby="registration-title" hidden>
+  <div class="inner-page-heading">
+    <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL REGISTRATION</p>
+    <h1 id="registration-title">Tell us a little <em>about you.</em></h1>
+    <p>Share the details below to help us understand your needs. This static form does not submit or store data until you connect it to a secure form service or backend.</p>
+  </div>
+  <form class="registration-form" id="registration-form">
+    <h2>Personal details</h2>
+    <div class="form-grid">
+      <label>Full name<input name="fullName" autocomplete="name" required></label>
+      <label>Father's name<input name="fatherName"></label>
+      <label>Age<input name="age" type="number" min="18" max="120"></label>
+      <label>Gender<select name="gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Prefer not to say</option><option>Other</option></select></label>
+      <label class="wide-field">Address<textarea name="address" rows="2"></textarea></label>
+      <label>City<input name="city" autocomplete="address-level2"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Mobile number<input name="mobile" type="tel" autocomplete="tel" required></label>
+      <label>Occupation<input name="occupation"></label>
+      <label>Marital status<select name="maritalStatus"><option value="">Select</option><option>Married</option><option>Engaged</option><option>Separated</option><option>Other</option></select></label>
+      <label>Spouse's name<input name="spouseName"></label>
+      <label>Preferred language<select name="language"><option>Hindi</option><option>English</option></select></label>
+    </div>
+    <p class="privacy-warning"><strong>Privacy note:</strong> The source document lists Aadhaar number as a field. This template intentionally does not collect Aadhaar because it is sensitive personal information and is usually unnecessary for an initial coaching enquiry. Add it only if you have a clear lawful need and secure handling arrangements.</p>
+    <h2>Relationship context</h2>
+    <div class="form-grid">
+      <label>How many years have you been married?<input name="yearsMarried" type="number" min="0" max="100"></label>
+      <label>Do you have children?<select name="children"><option value="">Select</option><option>Yes</option><option>No</option></select></label>
+      <label>Will your partner also join coaching?<select name="partnerJoining"><option value="">Select</option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+      <label>Have you taken advice from a marriage counsellor or coach before?<select name="priorCoaching"><option value="">Select</option><option>Yes</option><option>No</option></select></label>
+    </div>
+    <fieldset><legend>What is the biggest problem in your relationship? Select all that apply.</legend>
+      <div class="check-grid">
+        <label><input type="checkbox" name="issues" value="Communication gap"> Communication gap</label><label><input type="checkbox" name="issues" value="Frequent arguments"> Frequent arguments</label><label><input type="checkbox" name="issues" value="Trust issues"> Trust issues</label><label><input type="checkbox" name="issues" value="Emotional distance"> Emotional distance</label><label><input type="checkbox" name="issues" value="Lack of physical intimacy"> Lack of physical intimacy</label><label><input type="checkbox" name="issues" value="Family interference"> Family interference</label><label><input type="checkbox" name="issues" value="Financial disagreements"> Financial disagreements</label><label><input type="checkbox" name="issues" value="Extra-marital relationship"> Extra-marital relationship</label><label><input type="checkbox" name="issues" value="Separation/divorce concerns"> Separation / divorce concerns</label><label><input type="checkbox" name="issues" value="Other"> Other</label>
+      </div>
+      <label class="wide-field">If you selected “Other”, please explain (optional; max 500 words)<textarea name="otherIssue" rows="4" maxlength="3500"></textarea></label>
+    </fieldset>
+    <label>What improvements would you like in your married life?<textarea name="desiredImprovements" rows="4"></textarea></label>
+    <h2>Coaching preferences</h2>
+    <fieldset><legend>Preferred format</legend><div class="check-grid"><label><input type="radio" name="format" value="Online session" required> Online session</label><label><input type="radio" name="format" value="Individual coaching"> Individual coaching</label><label><input type="radio" name="format" value="Couple coaching"> Couple coaching</label><label><input type="radio" name="format" value="One-to-one private online coaching"> One-to-one private online coaching</label></div></fieldset>
+    <fieldset><legend>Choose a package</legend><div class="check-grid"><label><input type="radio" name="package" value="3 sessions — ₹2,799" required> 3 sessions — ₹2,799</label><label><input type="radio" name="package" value="5 sessions — ₹4,199" > 5 sessions — ₹4,199 (listed original price ₹4,599)</label><label><input type="radio" name="package" value="7 sessions — ₹5,899"> 7 sessions — ₹5,899 (listed original price ₹6,399)</label></div></fieldset>
+    <p class="small-note">Each session is 35 minutes. The document states a minimum package of 3 sessions and a maximum of 7 sessions. Booking slots are shown by date and evening time, subject to availability.</p>
+    <h2>Consent and agreement</h2>
+    <div class="consent-list">
+      <label><input type="checkbox" name="accurateInfo" required> I confirm the information provided is accurate and complete.</label>
+      <label><input type="checkbox" name="termsAccepted" required> I have read and agree to the Coaching Terms &amp; Conditions.</label>
+      <label><input type="checkbox" name="refundAccepted" required> I have read and understood the Refund, Cancellation and Rescheduling Policy.</label>
+      <label><input type="checkbox" name="noGuaranteeAccepted" required> I understand that coaching does not guarantee a specific relationship outcome.</label>
+      <label><input type="checkbox" name="privacyAccepted" required> I have read the Privacy Policy and consent to use of my information to provide coaching services.</label>
+      <label><input type="checkbox" name="marketingConsent"> Optional: I agree to receive updates and promotional messages by WhatsApp, SMS or email.</label>
+    </div>
+    <p class="privacy-warning">The document lists a ₹99 registration fee, while the current website says there is no additional registration fee. Please resolve this inconsistency before publishing or collecting payment.</p>
+    <button class="button button-dark" type="submit">Review registration details <span aria-hidden="true">→</span></button>
+    <p class="form-status" id="registration-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="page-view" id="view-policies" aria-labelledby="policies-title" hidden>
+  <div class="inner-page-heading"><p class="eyebrow"><span class="eyebrow-line"></span> PLEASE READ BEFORE BOOKING</p><h1 id="policies-title">Policies &amp; <em>terms.</em></h1><p>These are the policy points supplied in the document, presented for review. Have the final terms and privacy wording checked for compliance before relying on them.</p></div>
+  <div class="policy-list">
+    <details open><summary>1. Services and no guarantee of results</summary><p>Services may include husband-and-wife relationship guidance, marriage and family-life coaching, communication and conflict-resolution sessions, pre-marital and post-marital guidance, mutual-understanding sessions and online consultations where available. The service aims to improve communication and understanding but does not guarantee reconciliation, settlement, marriage restoration or any particular outcome. Relationship decisions remain with the individuals concerned.</p></details>
+    <details><summary>2. Voluntary participation and safety</summary><p>All coaching and dispute-resolution sessions must be voluntary. No one should be forced or pressured to participate. Where there is domestic violence, threats, abuse, coercion or immediate danger, the affected person's safety takes priority; appropriate authorities or qualified professionals may be more suitable than joint coaching.</p></details>
+    <details><summary>3. Confidentiality and privacy</summary><p>Personal information and discussions shared during sessions are treated as confidential, subject to applicable law and legal obligations. Information should not be shared with third parties without client consent, except where disclosure is required by law or necessary to address an immediate safety concern. Publish a complete privacy notice explaining what data is collected, why, where it is stored, who can access it and how clients can request access or deletion.</p></details>
+    <details><summary>4. Appointments and session conduct</summary><p>Appointments must be booked in advance. Each session is 35 minutes. Clients should attend at the scheduled time; arriving late does not necessarily extend the session. The coach is also expected to follow the scheduled time. Both parties' permission is required to record a session. The document says available dates and evening times are shown in the booking slots.</p></details>
+    <details><summary>5. Cancellation and rescheduling</summary><p>The document contains both a general request to notify in advance and a specific statement requiring at least 48 hours' notice, followed by a statement that cancellation may be informed at least 24 hours before. These timeframes conflict and should be clarified before publication. Emergency rescheduling may be possible. If the coach cancels, the client may be offered rescheduling or an applicable refund.</p></details>
+    <details><summary>6. Fees and packages</summary><ul><li>3 sessions: ₹2,799 (35 minutes each)</li><li>5 sessions: listed original amount ₹4,599; discounted amount ₹4,199</li><li>7 sessions: listed original amount ₹6,399; discounted amount ₹5,899</li><li>The document says a minimum of 3 sessions and maximum of 7 sessions.</li><li>Fees are to be paid before booking; UPI is accepted. After successful payment, confirmation may be sent by email or WhatsApp and a receipt provided. Package validity and remaining sessions should be shown before payment. Additional services may have a separate fee if disclosed in advance.</li></ul></details>
+    <details><summary>7. Refunds</summary><p>The document says a single-session fee is generally non-refundable after booking confirmation, subject to applicable law; unused-package refund conditions should be disclosed in advance. If the coach cannot provide the service, rescheduling or an applicable refund may be offered. Duplicate payments or verified technical payment failures should be refunded. Approved refunds are intended to be processed within 7–10 working days. The document itself notes that a “non-refundable” label does not override applicable consumer law.</p></details>
+    <details><summary>8. Client responsibilities</summary><p>Clients agree to provide accurate information, behave respectfully, avoid threatening, harassing or abusing other participants or staff, avoid misuse of the website or services, and not submit false or misleading information. Clients should participate honestly, respectfully and willingly; improvement may require personal effort, communication and consistent participation.</p></details>
+    <details><summary>9. Professional limitations</summary><p>Coaching is not a substitute for legal advice, medical treatment, psychiatric care or professional mental-health treatment. Clients may be advised to consult qualified lawyers, doctors or mental-health professionals where necessary.</p></details>
+    <details><summary>10. Intellectual property, liability and changes</summary><p>The document identifies website content, logos, designs, text, graphics and materials as the property of “Married Life Coach” unless otherwise stated and prohibits unauthorised copying or commercial use. It also seeks to limit responsibility for personal decisions, relationship outcomes and indirect losses to the extent permitted by applicable law. Terms may be updated and published on the website.</p></details>
+    <details><summary>11. Governing law and jurisdiction</summary><p>The document states that the terms are governed by the laws of India and that courts with competent jurisdiction in the applicable location shall have jurisdiction, subject to applicable law.</p></details>
+    <details><summary>12. Client consent and marketing</summary><p>Registration consent should confirm that information is accurate, the client has read the coaching terms and refund/cancellation/rescheduling policy, understands that outcomes are not guaranteed, and consents to use of personal information to provide coaching services. Consent to marketing messages by WhatsApp, SMS or email should remain optional and separate from required service consent.</p></details>
+  </div>
+  <div class="doc-card"><h2>Business details to add before publishing</h2><p>The source document has headings for office address and Google Maps location but does not provide the actual address or map link. Add verified business contact details and a working map link here.</p></div>
+</section>

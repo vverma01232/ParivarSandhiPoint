@@ -13,6 +13,8 @@ const viewLabels = {
   home: "DASHBOARD",
   plans: "PLANS",
   appointment: "BOOK AN APPOINTMENT",
+  services: "SERVICES & ABOUT",
+  policies: "POLICIES & TERMS",
 };
 
 let bookingLoaded = false;
@@ -187,3 +189,17 @@ mobileMenu.addEventListener("click", () => {
   const isOpen = sidebar.classList.toggle("is-open");
   mobileMenu.setAttribute("aria-expanded", String(isOpen));
 });
+
+document
+  .querySelector("#registration-form")
+  ?.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const status = document.querySelector("#registration-status");
+
+    if (status) {
+      status.textContent =
+        "Your details have not been sent or saved. " +
+        "Please contact us to complete your registration.";
+    }
+  });
