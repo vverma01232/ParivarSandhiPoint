@@ -2588,7 +2588,7 @@ h3 {
   transform: translateY(8px);
   transform-box: view-box;
   transform-origin: center;
-  animation: familySceneCycle 18s infinite;
+  animation: familySceneCycle 9s infinite;
 }
 
 .family-scene.scene-sad {
@@ -3555,19 +3555,6 @@ h3 {
   }
 }
 
-.next-step-primary .next-step-card-content h3 {
-  color: #252820;
-}
-
-.next-step-primary .next-step-card-content p {
-  color: #65685f;
-}
-
-.next-step-primary .next-step-number,
-.next-step-primary .next-step-eyebrow {
-  color: #65685f;
-}
-
 /* Card visibility and subtle shadow */
 .next-step-card {
   border: 1px solid #e5e1d7;
@@ -3590,4 +3577,37 @@ h3 {
 .next-step-primary:hover,
 .next-step-secondary:hover {
   box-shadow: 0 10px 28px rgba(35, 40, 32, 0.14);
+}
+
+
+/* Fix featured plan ribbon overlapping the session count */
+.plan-featured .plan-ribbon {
+  position: static;
+  display: table;
+  width: fit-content;
+  max-width: 100%;
+  margin: -19px 0 16px -16px;
+  padding: 6px 9px;
+  border-radius: 0 0 5px 0;
+}
+
+.plan-featured .plan-top {
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.plan-featured .plan-name {
+  min-width: 0;
+}
+
+.plan-featured .plan-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Keep the ribbon spacing consistent with responsive card padding */
+@media (max-width: 1050px) {
+  .plan-featured .plan-ribbon {
+    margin-left: -13px;
+  }
 }
