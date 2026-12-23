@@ -162,75 +162,427 @@
                 </svg>
               </button>
             </div>
-            <div class="hero-art" aria-hidden="true">
-              <div class="orbit orbit-one"></div>
-              <div class="orbit orbit-two"></div>
-              <div class="orbit-core"><span>PS</span></div>
-              <span class="art-caption art-caption-top">A LITTLE CLOSER</span>
-              <span class="art-caption art-caption-bottom">TOGETHERWISE</span>
-              <span class="art-spark art-spark-one">✳</span>
-              <span class="art-spark art-spark-two">·</span>
+
+            <div class="hero-art family-animation" aria-hidden="true">
+              <svg class="family-story" viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                  <linearGradient id="familyBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#F8F4E9" />
+                    <stop offset="100%" stop-color="#E5EBDD" />
+                  </linearGradient>
+                  <linearGradient id="greenBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#234F40" />
+                    <stop offset="100%" stop-color="#102F28" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Shared background -->
+                <rect x="5" y="5" width="470" height="330" rx="30" fill="url(#familyBg)" />
+
+                <circle cx="420" cy="55" r="24" fill="#D8C69A" opacity=".35" />
+                <circle cx="55" cy="275" r="34" fill="#A6B69B" opacity=".25" />
+
+                <!-- Scene 1: Family feeling disconnected -->
+                <g class="family-scene scene-sad">
+                  <text x="240" y="38" text-anchor="middle" font-size="11" letter-spacing="2.5" font-weight="700"
+                    fill="#8A6959">
+                    WHEN WORDS FEEL HARD
+                  </text>
+
+                  <!-- Thought bubbles -->
+                  <g fill="#FFFDF7" stroke="#D7C8BA" stroke-width="1.5">
+                    <circle cx="105" cy="78" r="20" />
+                    <circle cx="375" cy="78" r="20" />
+                  </g>
+                  <g stroke="#B18D7A" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M98 72l14 12M112 72L98 84" />
+                    <path d="M368 72l14 12M382 72l-14 12" />
+                  </g>
+
+                  <!-- Left adult -->
+                  <g transform="translate(125 105)">
+                    <path d="M-39 98Q-43 49-19 43H19Q43 49 39 98Z" fill="#B66F61" />
+                    <path d="M-22 52L0 75L22 52" fill="#F8E8D9" />
+                    <rect x="-9" y="28" width="18" height="24" rx="8" fill="#DCA47E" />
+                    <circle cy="4" r="29" fill="#DCA47E" />
+                    <path d="M-29 2Q-35-29-7-31Q20-38 29-8L26 4L18-12Q-1-4-20-13L-27 9Z" fill="#3E302B" />
+                    <circle cx="-10" cy="6" r="2" fill="#48352E" />
+                    <circle cx="10" cy="6" r="2" fill="#48352E" />
+                    <path d="M-8 19Q0 12 8 19" fill="none" stroke="#8C5146" stroke-width="2" stroke-linecap="round" />
+                    <path d="M-28 12Q-38 30-22 33" fill="none" stroke="#8C5146" stroke-width="2" />
+                  </g>
+
+                  <!-- Right adult -->
+                  <g transform="translate(355 105)">
+                    <path d="M-39 98Q-43 49-19 43H19Q43 49 39 98Z" fill="#758A68" />
+                    <path d="M-22 52L0 75L22 52" fill="#F5E9D5" />
+                    <rect x="-9" y="28" width="18" height="24" rx="8" fill="#E3B494" />
+                    <circle cy="4" r="29" fill="#E3B494" />
+                    <path d="M-30-4Q-35-36-8-35Q25-36 31-5L29 31L19 37L20 2L14-14Q-7-4-22-13L-26 8L-22 35L-31 29Z"
+                      fill="#49362D" />
+                    <circle cx="-10" cy="6" r="2" fill="#48352E" />
+                    <circle cx="10" cy="6" r="2" fill="#48352E" />
+                    <path d="M-8 19Q0 12 8 19" fill="none" stroke="#985C4C" stroke-width="2" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Child sitting apart -->
+                  <g transform="translate(240 204)">
+                    <path d="M-23 47L-29 77H-7L0 57L7 77H29L23 47Z" fill="#D4A65F" />
+                    <path d="M-28 16Q-34 2-17-2H17Q34 2 28 16L24 49H-24Z" fill="#D8AD6D" />
+                    <circle cy="-19" r="22" fill="#D9A47D" />
+                    <path d="M-22-22Q-21-45 1-43Q23-41 23-18L14-27Q-2-19-17-26Z" fill="#4C382E" />
+                    <circle cx="-7" cy="-18" r="1.8" fill="#48352E" />
+                    <circle cx="7" cy="-18" r="1.8" fill="#48352E" />
+                    <path d="M-6-7Q0-12 6-7" fill="none" stroke="#8C5146" stroke-width="2" stroke-linecap="round" />
+                  </g>
+
+                  <text x="240" y="313" text-anchor="middle" font-size="12" font-weight="600" fill="#6F6356">
+                    Sometimes, we need a little help.
+                  </text>
+                </g>
+
+                <!-- Scene 2: Finding guidance -->
+                <g class="family-scene scene-guidance">
+                  <rect x="22" y="20" width="436" height="300" rx="24" fill="url(#greenBg)" />
+
+                  <circle cx="240" cy="103" r="57" fill="#FFFFFF" opacity=".06" />
+                  <circle cx="240" cy="103" r="44" fill="#FFFFFF" opacity=".06" />
+
+                  <text x="240" y="39" text-anchor="middle" font-size="10" letter-spacing="2" font-weight="700"
+                    fill="#D9C28A">
+                    A SPACE TO BE HEARD
+                  </text>
+
+                  <!-- Brand symbol -->
+                  <circle cx="240" cy="86" r="22" fill="#D8BD7B" />
+                  <path d="M227 87Q240 69 253 87Q240 105 227 87Z" fill="#244A3C" />
+                  <path d="M240 77V96" stroke="#244A3C" stroke-width="2" />
+
+                  <!-- Counselor -->
+                  <g transform="translate(240 145)">
+                    <path d="M-36 68Q-40 24-17 20H17Q40 24 36 68Z" fill="#D9BD7D" />
+                    <path d="M-18 25L0 45L18 25" fill="#F9F3E6" />
+                    <rect x="-8" y="8" width="16" height="19" rx="7" fill="#D6A17D" />
+                    <circle cy="-13" r="25" fill="#D6A17D" />
+                    <path d="M-25-17Q-25-42 0-41Q26-40 27-12L18-22Q0-12-17-23L-22-5Z" fill="#49352D" />
+                    <circle cx="-8" cy="-12" r="1.8" fill="#48352E" />
+                    <circle cx="8" cy="-12" r="1.8" fill="#48352E" />
+                    <path d="M-7-2Q0 5 7-2" fill="none" stroke="#8C5146" stroke-width="2" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Family members listening -->
+                  <g transform="translate(106 185)">
+                    <path d="M-30 48Q-34 17-16 13H16Q34 17 30 48Z" fill="#C47A69" />
+                    <rect x="-7" y="2" width="14" height="17" rx="6" fill="#DCA47E" />
+                    <circle cy="-17" r="22" fill="#DCA47E" />
+                    <path d="M-22-17Q-27-39-5-40Q19-39 23-16L17-9L13-25Q-2-17-18-25Z" fill="#40312A" />
+                    <circle cx="-7" cy="-16" r="1.8" fill="#48352E" />
+                    <circle cx="7" cy="-16" r="1.8" fill="#48352E" />
+                    <path d="M-6-6Q0 0 6-6" fill="none" stroke="#8C5146" stroke-width="2" />
+                  </g>
+
+                  <g transform="translate(374 185)">
+                    <path d="M-30 48Q-34 17-16 13H16Q34 17 30 48Z" fill="#8A9A79" />
+                    <rect x="-7" y="2" width="14" height="17" rx="6" fill="#E3B494" />
+                    <circle cy="-17" r="22" fill="#E3B494" />
+                    <path d="M-23-19Q-27-42-3-42Q23-40 23-14L21 14L14 19L15-21Q-2-14-17-25Z" fill="#49362D" />
+                    <circle cx="-7" cy="-16" r="1.8" fill="#48352E" />
+                    <circle cx="7" cy="-16" r="1.8" fill="#48352E" />
+                    <path d="M-6-6Q0 0 6-6" fill="none" stroke="#985C4C" stroke-width="2" />
+                  </g>
+
+                  <!-- Connecting conversation lines -->
+                  <g fill="none" stroke="#D9C28A" stroke-width="1.5" stroke-linecap="round" opacity=".8">
+                    <path d="M137 151Q174 120 207 138" />
+                    <path d="M273 138Q310 120 343 151" />
+                  </g>
+
+                  <rect x="79" y="253" width="322" height="39" rx="19.5" fill="#FFFFFF" opacity=".1" />
+                  <text x="240" y="269" text-anchor="middle" font-size="10" letter-spacing="1.5" font-weight="700"
+                    fill="#D9C28A">
+                    PARIVAR SANDHI POINT
+                  </text>
+                  <text x="240" y="283" text-anchor="middle" font-size="10" fill="#FFFFFF">
+                    Listen · Understand · Resolve
+                  </text>
+                </g>
+
+                <!-- Scene 3: Reconnection -->
+                <g class="family-scene scene-happy">
+                  <text x="240" y="38" text-anchor="middle" font-size="11" letter-spacing="2.5" font-weight="700"
+                    fill="#476B4D">
+                    A NEW WAY FORWARD
+                  </text>
+
+                  <!-- Celebration sparkles -->
+                  <g fill="#C6A35C">
+                    <path d="M78 75l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" />
+                    <path d="M397 93l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" />
+                    <circle cx="118" cy="130" r="3" />
+                    <circle cx="362" cy="133" r="3" />
+                  </g>
+
+                  <!-- Left adult -->
+                  <g transform="translate(133 116)">
+                    <path d="M-43 96Q-46 48-19 41H19Q46 48 43 96Z" fill="#B66F61" />
+                    <path d="M-20 49L0 72L20 49" fill="#FFF0DF" />
+                    <rect x="-9" y="26" width="18" height="25" rx="8" fill="#DCA47E" />
+                    <circle cy="3" r="29" fill="#DCA47E" />
+                    <path d="M-29 2Q-34-28-8-31Q20-37 29-7L25 3L18-13Q-1-4-20-13L-27 9Z" fill="#3E302B" />
+                    <circle cx="-10" cy="5" r="2" fill="#48352E" />
+                    <circle cx="10" cy="5" r="2" fill="#48352E" />
+                    <path d="M-10 15Q0 27 10 15" fill="none" stroke="#8C5146" stroke-width="2.5"
+                      stroke-linecap="round" />
+                    <circle cx="-18" cy="12" r="4" fill="#D88779" opacity=".6" />
+                    <circle cx="18" cy="12" r="4" fill="#D88779" opacity=".6" />
+                  </g>
+
+                  <!-- Right adult -->
+                  <g transform="translate(347 116)">
+                    <path d="M-43 96Q-46 48-19 41H19Q46 48 43 96Z" fill="#758A68" />
+                    <path d="M-20 49L0 72L20 49" fill="#FFF1DB" />
+                    <rect x="-9" y="26" width="18" height="25" rx="8" fill="#E3B494" />
+                    <circle cy="3" r="29" fill="#E3B494" />
+                    <path d="M-30-4Q-35-36-8-35Q25-36 31-5L29 31L19 37L20 2L14-14Q-7-4-22-13L-26 8L-22 35L-31 29Z"
+                      fill="#49362D" />
+                    <circle cx="-10" cy="5" r="2" fill="#48352E" />
+                    <circle cx="10" cy="5" r="2" fill="#48352E" />
+                    <path d="M-10 15Q0 27 10 15" fill="none" stroke="#985C4C" stroke-width="2.5"
+                      stroke-linecap="round" />
+                    <circle cx="-18" cy="12" r="4" fill="#D88779" opacity=".6" />
+                    <circle cx="18" cy="12" r="4" fill="#D88779" opacity=".6" />
+                  </g>
+
+                  <!-- Child in the middle -->
+                  <g transform="translate(240 192)">
+                    <path d="M-27 41Q-30 17-15 12H15Q30 17 27 41Z" fill="#D1A45F" />
+                    <rect x="-7" y="2" width="14" height="15" rx="6" fill="#D9A47D" />
+                    <circle cy="-16" r="22" fill="#D9A47D" />
+                    <path d="M-22-20Q-21-43 1-40Q23-38 23-16L14-25Q-2-17-17-25Z" fill="#4C382E" />
+                    <circle cx="-7" cy="-15" r="1.8" fill="#48352E" />
+                    <circle cx="7" cy="-15" r="1.8" fill="#48352E" />
+                    <path d="M-7-6Q0 2 7-6" fill="none" stroke="#8C5146" stroke-width="2" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Family connection -->
+                  <path d="M165 225Q198 250 216 226M264 226Q284 250 315 225" fill="none" stroke="#C6A35C"
+                    stroke-width="2.5" stroke-linecap="round" />
+
+                  <rect x="70" y="266" width="340" height="39" rx="19.5" fill="#214B3D" />
+                  <text x="240" y="282" text-anchor="middle" font-size="10" letter-spacing="1.5" font-weight="700"
+                    fill="#E8D3A0">
+                    TOGETHER · FOREVER · BETTER
+                  </text>
+                  <text x="240" y="295" text-anchor="middle" font-size="10" fill="#FFFFFF">
+                    Rishtey judne ke liye hote hain.
+                  </text>
+                </g>
+
+              </svg>
+            </div>
+
+          </section>
+
+
+          <!-- PARIVAR SANDHI POINT: EDITORIAL INTRODUCTION -->
+          <section class="intro-editorial" aria-label="About Parivar Sandhi Point">
+            <div class="intro-editorial-top">
+              <span class="intro-editorial-label">
+                <span class="intro-label-dot"></span>
+                A SPACE FOR BETTER RELATIONSHIPS
+              </span>
+              <span class="intro-editorial-index">01 / OUR PURPOSE</span>
+            </div>
+
+            <div class="intro-editorial-content">
+              <div class="intro-editorial-heading">
+                <h2>
+                  Every relationship<br />
+                  deserves a chance to <em>be understood.</em>
+                </h2>
+                <span class="intro-editorial-mark" aria-hidden="true">✳</span>
+              </div>
+
+              <div class="intro-editorial-bottom">
+                <p class="intro-editorial-description">
+                  Welcome to Parivar Sandhi Point — a thoughtful space for individuals
+                  and couples navigating the complexities of marriage, family, and
+                  relationships. We encourage open conversations, mutual understanding,
+                  and meaningful steps towards a better way forward.
+                </p>
+
+                <div class="intro-editorial-services">
+                  <span>Relationship Guidance</span>
+                  <span>Marriage & Family Coaching</span>
+                  <span>Communication & Conflict Resolution</span>
+                  <span>Pre & Post-Marital Guidance</span>
+                  <span>Online Consultations</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="intro-editorial-footer">
+              <span>LISTEN WITH CARE.</span>
+              <span>UNDERSTAND WITH EMPATHY.</span>
+              <span>MOVE FORWARD TOGETHER. ↗</span>
             </div>
           </section>
 
-          <section class="dashboard-section" aria-labelledby="dashboard-actions-title">
-            <div class="section-heading">
+          <!-- NEXT STEPS: EDITORIAL SECTION -->
+          <section class="next-steps-editorial" aria-labelledby="dashboard-actions-title">
+
+            <div class="next-steps-top">
+              <span class="intro-editorial-label">
+                <span class="intro-label-dot"></span>
+                YOUR NEXT STEP
+              </span>
+              <span class="intro-editorial-index">02 / LET'S BEGIN</span>
+            </div>
+
+            <div class="next-steps-heading">
               <div>
-                <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT STEP</p>
-                <h2 class="section-title" id="dashboard-actions-title">Support, made simple.</h2>
+                <h2 class="section-title" id="dashboard-actions-title">
+                  Support, made simple<span class="heading-period">.</span>
+                </h2>
+                <p class="next-steps-description">
+                  Every meaningful change begins with a conversation.
+                  Choose the next step that feels right for you.
+                </p>
               </div>
+              <span class="next-steps-mark" aria-hidden="true">✳</span>
             </div>
-            <div class="dashboard-actions">
-              <article class="dashboard-action">
-                <span class="card-label">BOOK AN APPOINTMENT</span>
-                <div>
-                  <h3>Choose a time that works.</h3>
-                  <p>See live availability and choose a 35-minute session plan.</p>
+
+            <div class="next-steps-grid">
+
+              <article class="next-step-card next-step-primary">
+                <div class="next-step-card-top">
+                  <span class="next-step-number">01</span>
+                  <span class="next-step-label">BEGIN YOUR JOURNEY</span>
+                  <span class="next-step-arrow" aria-hidden="true">↗</span>
                 </div>
-                <button class="button button-dark" data-view-link="appointment">Book an appointment <span
-                    aria-hidden="true">→</span></button>
-              </article>
-              <article class="dashboard-action">
-                <span class="card-label">YOUR SESSIONS</span>
-                <div>
-                  <h3>Check your progress.</h3>
-                  <p>Use your booking reference and email to see your status and sessions remaining.</p>
+
+                <div class="next-step-card-content">
+                  <span class="next-step-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <rect x="3.5" y="5" width="17" height="15" rx="2" />
+                      <path d="M7.5 3.5v3M16.5 3.5v3M3.5 10h17M8 14h3m2 0h3" />
+                    </svg>
+                  </span>
+
+                  <h3>Choose a time<br />that works for you.</h3>
+
+                  <p>
+                    Explore available appointments, find a convenient time,
+                    and select a session package for your journey.
+                  </p>
                 </div>
-                <button class="button button-outline" data-view-link="appointment" data-booking-mode="lookup">Check
-                  appointment <span aria-hidden="true">→</span></button>
+
+                <button class="next-step-link" data-view-link="appointment">
+                  Book an appointment
+                  <span aria-hidden="true">→</span>
+                </button>
               </article>
+
+              <article class="next-step-card next-step-secondary">
+                <div class="next-step-card-top">
+                  <span class="next-step-number">02</span>
+                  <span class="next-step-label">CONTINUE YOUR JOURNEY</span>
+                  <span class="next-step-arrow" aria-hidden="true">↗</span>
+                </div>
+
+                <div class="next-step-card-content">
+                  <span class="next-step-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3.5 2" />
+                      <path d="m8 3.8 1.2 2M16 3.8l-1.2 2" />
+                    </svg>
+                  </span>
+
+                  <h3>Your journey,<br />at your own pace.</h3>
+
+                  <p>
+                    Revisit your booking, check appointment status,
+                    and see how many sessions remain in your package.
+                  </p>
+                </div>
+
+                <button class="next-step-link next-step-link-outline" data-view-link="appointment"
+                  data-booking-mode="lookup">
+                  Check your appointment
+                  <span aria-hidden="true">→</span>
+                </button>
+              </article>
+
             </div>
+
+            <!-- COACHING JOURNEY -->
+            <section class="journey-editorial" aria-labelledby="journey-title">
+
+              <div class="journey-editorial-top">
+                <span class="intro-editorial-label">
+                  <span class="intro-label-dot"></span>
+                  A GENTLE WAY FORWARD
+                </span>
+                <span class="intro-editorial-index">03 / THE PROCESS</span>
+              </div>
+
+              <div class="journey-editorial-heading">
+                <h2 id="journey-title">
+                  Three steps.<br />
+                  <em>One step at a time.</em>
+                </h2>
+
+                <p>
+                  No rush, no pressure. Just a thoughtful process
+                  designed around listening, understanding, and moving forward.
+                </p>
+              </div>
+
+              <ol class="journey-editorial-steps">
+
+                <li class="journey-editorial-step">
+                  <span class="journey-editorial-number">01</span>
+                  <span class="journey-editorial-line" aria-hidden="true"></span>
+                  <div class="journey-editorial-copy">
+                    <h3>Share</h3>
+                    <p>Begin with your concerns, your experiences, and what matters to you.</p>
+                  </div>
+                  <span class="journey-editorial-symbol" aria-hidden="true">↗</span>
+                </li>
+
+                <li class="journey-editorial-step">
+                  <span class="journey-editorial-number">02</span>
+                  <span class="journey-editorial-line" aria-hidden="true"></span>
+                  <div class="journey-editorial-copy">
+                    <h3>Understand</h3>
+                    <p>Explore perspectives and choose a session plan that suits your needs.</p>
+                  </div>
+                  <span class="journey-editorial-symbol" aria-hidden="true">↗</span>
+                </li>
+
+                <li class="journey-editorial-step">
+                  <span class="journey-editorial-number">03</span>
+                  <span class="journey-editorial-line" aria-hidden="true"></span>
+                  <div class="journey-editorial-copy">
+                    <h3>Move forward</h3>
+                    <p>Choose an available time. Your appointment is confirmed after payment verification.</p>
+                  </div>
+                  <span class="journey-editorial-symbol" aria-hidden="true">✳</span>
+                </li>
+
+              </ol>
+
+              <div class="journey-editorial-footer">
+                <span>35 MINUTES PER SESSION</span>
+                <span>LISTEN WITH CARE. MOVE FORWARD TOGETHER. ↗</span>
+              </div>
+
+            </section>
+
           </section>
 
-          <section class="journey-section" aria-labelledby="journey-title">
-            <div class="section-heading section-heading-compact">
-              <div>
-                <p class="eyebrow"><span class="eyebrow-line"></span> YOUR COACHING JOURNEY</p>
-                <h2 class="section-title" id="journey-title">Three steps, at your pace.</h2>
-              </div>
-              <span class="small-note">35 MINUTES PER SESSION</span>
-            </div>
-            <ol class="journey-steps">
-              <li><span class="journey-number">01</span>
-                <div>
-                  <h3>Share</h3>
-                  <p>Tell us what support you need.</p>
-                </div>
-              </li>
-              <li><span class="journey-number">02</span>
-                <div>
-                  <h3>Choose</h3>
-                  <p>Select an open time and session plan.</p>
-                </div>
-              </li>
-              <li><span class="journey-number">03</span>
-                <div>
-                  <h3>Confirm</h3>
-                  <p>We verify payment before confirming.</p>
-                </div>
-              </li>
-            </ol>
-          </section>
         </section>
 
         <section class="page-view" id="view-plans" aria-labelledby="plans-title" hidden>
@@ -300,7 +652,8 @@
               <img class="payment-qr" src="assets/payment-qr.svg" alt="UPI payment QR for Parivar Sandhi Point" />
               <p>Enter the exact plan amount shown in the booking form. There is no additional registration fee.</p>
               <div class="upi-details"><span>UPI ID</span><code>vaibhav001verma@okicii</code></div>
-              <p class="booking-payment-note">Payment is checked manually. The selected slot remains pending until it is
+              <p class="booking-payment-note">Payment is checked manually. The selected slot remains pending until it
+                is
                 verified.</p>
               <p class="booking-intake-link">For additional relationship context, <a
                   href="https://docs.google.com/forms/d/e/1FAIpQLScq9ggH4VXr_t9Us-MMw5HeIfAG9_uXA-I7TcuFmk83cO9N5w/viewform?usp=header"
@@ -666,9 +1019,9 @@
               </button>
             </div>
             <div class="footer-bottom">
-            <span>© 2026 Parivar Sandhi Point. All rights reserved.</span>
-            <span>Made for better understanding and stronger relationships.</span>
-          </div>
+              <span>© 2026 Parivar Sandhi Point. All rights reserved.</span>
+              <span>Made for better understanding and stronger relationships.</span>
+            </div>
           </div>
         </footer>
       </div>
