@@ -3611,3 +3611,437 @@ h3 {
     margin-left: -13px;
   }
 }
+
+
+/* Plans page welcome heading */
+.plans-welcome-heading {
+  margin-bottom: 42px;
+  padding: 30px 32px;
+  border: 1px solid #e3e8df;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f0f5ee 0%, #fffdf7 100%);
+}
+
+.plans-welcome-label {
+  margin: 0 0 14px;
+  color: #8a6c32;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.plans-welcome-heading h1 {
+  margin: 0;
+  color: #214b3d;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.plans-welcome-heading h1 span {
+  display: block;
+  color: #a47c32;
+}
+
+.plans-welcome-description {
+  max-width: 580px;
+  margin: 16px 0 0;
+  color: #626b62;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Demo plan card */
+.demo-plan-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #d9c28a !important;
+  background: linear-gradient(160deg, #fffdf6, #f4edda) !important;
+}
+
+.demo-plan-ribbon {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-bottom: 18px;
+  padding: 7px 11px;
+  border-radius: 5px;
+  background: #214b3d;
+  color: #fff8e7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.demo-plan-card .plan-price {
+  color: #a47c32;
+  font-weight: 900;
+}
+
+.demo-plan-card .plan-price span {
+  color: #214b3d;
+}
+
+.demo-plan-card .plan-name {
+  color: #214b3d;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .plans-welcome-heading {
+    padding: 24px 20px;
+    margin-bottom: 30px;
+  }
+
+  .plans-welcome-heading h1 {
+    font-size: 31px;
+    letter-spacing: -0.8px;
+  }
+
+  .plans-welcome-heading h1 span {
+    font-size: 32px;
+  }
+}
+
+/* Plans page: 2 plans per row */
+.plans-page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Keep plan cards at equal height */
+.plans-page-grid .plan-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Mobile: stack plans into one column */
+@media (max-width: 600px) {
+  .plans-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================
+   PARIVAR SANDHI POINT
+   Improved small-text readability
+   ========================================= */
+
+/* Base text */
+body {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Paragraphs and supporting descriptions */
+.page-view p,
+.welcome-description,
+.welcome-copy,
+.hero-copy > p,
+.intro-editorial-description,
+.next-steps-description,
+.next-step-card-content p,
+.journey-editorial-heading > p,
+.journey-editorial-copy p,
+.plan-card > p,
+.pricing-note,
+.info-card p,
+.about-panel > p,
+.contact-panel p,
+.policy-content p,
+.policy-content li,
+.policy-intro p,
+.policy-contact p {
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* Sidebar and navigation */
+.nav-item {
+  font-size: 14px;
+}
+
+.sidebar-label,
+.sidebar-note p,
+.note-caption,
+.profile-copy span {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.profile-copy strong {
+  font-size: 14px;
+}
+
+/* Small labels and section captions */
+.eyebrow,
+.intro-editorial-label,
+.intro-editorial-index,
+.next-step-label,
+.next-step-number,
+.card-label,
+.plan-name,
+.plan-count,
+.plan-ribbon,
+.plans-welcome-label {
+  font-size: 12px;
+}
+
+/* Buttons and interactive links */
+button,
+.button,
+.next-step-link,
+.footer-link {
+  font-size: 14px;
+}
+
+/* Booking and payment details */
+.booking-payment-aside p,
+.booking-payment-aside .upi-details,
+.booking-payment-aside .booking-intake-link,
+.booking-app-fallback {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Footer readability */
+.footer-description,
+.footer-disclaimer,
+.footer-contact a,
+.footer-address p,
+.footer-link,
+.footer-bottom {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.footer-contact-label {
+  font-size: 12px;
+}
+
+/* Policy headings and expandable sections */
+.policy-list summary {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.policy-content li {
+  margin-bottom: 8px;
+}
+
+/* Welcome screen */
+.welcome-kicker,
+.welcome-signoff,
+.welcome-bottomline {
+  font-size: 12px;
+}
+
+.welcome-description {
+  max-width: 460px;
+}
+
+/* Improve readability on smaller screens */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  .page-view p,
+  .intro-editorial-description,
+  .next-steps-description,
+  .next-step-card-content p,
+  .journey-editorial-copy p,
+  .plan-card > p,
+  .info-card p,
+  .about-panel > p,
+  .contact-panel p,
+  .policy-content p,
+  .policy-content li {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .nav-item,
+  .policy-list summary {
+    font-size: 14px;
+  }
+
+  .footer-description,
+  .footer-disclaimer,
+  .footer-contact a,
+  .footer-address p,
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+
+
+/* Premium editorial introduction */
+.intro-editorial-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 30px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.intro-editorial-description {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  margin: 0;
+  padding-left: 20px;
+  border-left: 2px solid #78917a;
+  color: #626b62;
+  font-size: clamp(15px, 1.25vw, 17px);
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: -0.2px;
+}
+
+/* Service cards */
+.intro-editorial-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 2px;
+  counter-reset: service;
+}
+
+.intro-editorial-services span {
+  counter-increment: service;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 78px;
+  padding: 18px 20px;
+  border: 1px solid #e7e8e0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.65);
+  color: #293d30;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.2px;
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.intro-editorial-services span::before {
+  content: "0" counter(service);
+  display: inline-flex;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #edf1e9;
+  color: #4f6d53;
+  font-family: "Geist Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+.intro-editorial-services span::after {
+  content: "↗";
+  margin-left: auto;
+  padding-left: 5px;
+  color: #78917a;
+  font-size: 15px;
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+@media (hover: hover) {
+  .intro-editorial-services span:hover {
+    transform: translateY(-2px);
+    border-color: #cbd7c7;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(39, 62, 44, 0.06);
+  }
+
+  .intro-editorial-services span:hover::after {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+
+/* Let the final service use the full row */
+.intro-editorial-services span:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .intro-editorial-bottom {
+    gap: 24px;
+  }
+
+  .intro-editorial-description {
+    padding-left: 15px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .intro-editorial-services {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .intro-editorial-services span {
+    min-height: 68px;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .intro-editorial-services span:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-editorial-services span,
+  .intro-editorial-services span::after {
+    transition: none;
+  }
+}
+
+
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid #d8dfd7;
+  border-radius: 999px;
+  background: #fff;
+  color: #234b3d;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.language-toggle:hover {
+  background: #edf2ec;
+  border-color: #a9b9aa;
+}
+
+.language-toggle:focus-visible {
+  outline: 2px solid #234b3d;
+  outline-offset: 3px;
+}
