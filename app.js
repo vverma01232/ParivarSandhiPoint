@@ -15,6 +15,7 @@ const viewLabels = {
   appointment: "BOOK AN APPOINTMENT",
   services: "SERVICES & ABOUT",
   policies: "POLICIES & TERMS",
+  achievements: "ACHIEVEMENTS",
 };
 
 let bookingLoaded = false;
@@ -730,4 +731,19 @@ document
   };
 
   window.pspCurrentLanguage = () => currentLanguage;
+})();
+
+// Rotate the dashboard achievement
+(() => {
+  const display = document.getElementById("dashboard-achievement-couple");
+  const cases = document.querySelectorAll(".achievement-case h3");
+  if (!display || !cases.length) return;
+
+  let index = 0;
+
+  setInterval(() => {
+    index = (index + 1) % cases.length;
+    display.textContent = cases[index].textContent.trim();
+    display.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 500 });
+  }, 3000); // 3000 = 3 seconds
 })();

@@ -98,6 +98,16 @@
           </svg>
           <span>Policies & Terms</span>
         </button>
+
+        <button class="nav-item" data-view="achievements">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 4h8v5a4 4 0 0 1-8 0V4Z" />
+            <path d="M8 6H4v2a5 5 0 0 0 5 5M16 6h4v2a5 5 0 0 1-5 5" />
+            <path d="M12 13v4m-4 3h8m-7-3h6" />
+          </svg>
+          <span>Achievements</span>
+        </button>
+
       </nav>
 
       <div class="sidebar-note">
@@ -144,6 +154,40 @@
 
       <div class="page-wrap">
         <section class="page-view is-visible" id="view-home" aria-labelledby="welcome-title">
+          <div class="dashboard-achievements" id="dashboard-achievements">
+            <span class="achievement-badge" aria-hidden="true">
+                <svg viewBox="0 0 120 145">
+                  <!-- ribbons -->
+                  <path fill="#314b3a" d="M36 82L18 132l18-4 11 14 17-52z" />
+                  <path fill="#52724f" d="M84 82l18 50-18-4-11 14-17-52z" />
+                  <!-- scalloped edge -->
+                  <circle cx="60" cy="55" r="42" fill="#e5bd4f" stroke="#e5bd4f" stroke-width="13"
+                    stroke-linecap="round" stroke-dasharray="0 16.49" />
+                  <!-- inner rings -->
+                  <circle cx="60" cy="55" r="34" fill="#f3d675" stroke="#c99a32" stroke-width="3" />
+                  <!-- star -->
+                  <path fill="#fffaf0"
+                    d="M60 33l6.5 13.5 14.5 2-10.5 10.5 2.5 15L60 67l-13 7 2.5-15L39 48.500l14.5-2z" />
+                </svg>
+              </span>
+            <div class="dashboard-achievements-content">
+              
+              <span class="dashboard-achievements-label">OUR ACHIEVEMENTS</span>
+              <h3>Every step towards understanding matters.</h3>
+
+              <div class="dashboard-achievement-display" aria-live="polite">
+                <span class="dashboard-achievement-status">LITIGATION WITHDRAWAL AFTER OUR COMMUNICATION</span>
+                <p id="dashboard-achievement-couple">Sonam vs Rohit</p>
+              </div>
+
+              <p>Every resolved dispute represents a step towards understanding and a better way forward.</p>
+            </div>
+
+            <button type="button" class="dashboard-achievements-button" id="dashboard-view-achievements"
+              data-view-link="achievements">
+              View All Achievements <span aria-hidden="true">→</span>
+            </button>
+          </div>
           <div class="welcome-row">
             <div>
               <p class="eyebrow"><span class="eyebrow-line"></span> RELATIONSHIP GUIDANCE, AT YOUR PACE</p>
@@ -1121,6 +1165,264 @@
             </a>
           </section>
         </section>
+
+        <!-- ACHIEVEMENTS PAGE -->
+        <section class="page-view achievements-page" id="view-achievements" aria-labelledby="achievements-title" hidden>
+
+          <div class="inner-page-heading achievements-heading">
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              LISTEN · UNDERSTAND · MOVE FORWARD
+            </p>
+            <h1 id="achievements-title">A year of <em>meaningful progress.</em></h1>
+            <p>
+              Every situation has its own story. These cases represent instances
+              where communication and intervention were followed by litigation
+              withdrawal during 2026.
+            </p>
+          </div>
+
+          <section class="achievements-summary" aria-label="2026 achievements summary">
+            <div class="achievements-summary-copy">
+              <span class="achievements-overline">OUR 2026 RECORD</span>
+              <h2>Progress begins<br />with a conversation.</h2>
+              <p>
+                A record of 31 listed cases in which litigation withdrawal
+                was reported following communication and intervention.
+              </p>
+            </div>
+            <div class="achievements-count">
+              <span class="achievements-count-number">31</span>
+              <span class="achievements-count-label">CASES LISTED</span>
+              <span class="achievements-count-year">2026</span>
+            </div>
+            <span class="achievements-decoration" aria-hidden="true">✳</span>
+          </section>
+
+          <section class="achievements-list-section" aria-labelledby="achievements-list-title">
+
+            <div class="achievements-list-heading">
+              <div>
+                <p class="eyebrow">THE YEAR IN REVIEW</p>
+                <h2 id="achievements-list-title">Cases &amp; outcomes<span>.</span></h2>
+              </div>
+              <span class="achievements-total">31 ENTRIES · 2026</span>
+            </div>
+
+            <div class="achievements-case-list">
+
+              <article class="achievement-case">
+                <span class="achievement-number">01</span>
+                <h3>Sonam <span>vs</span> Rohit</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">02</span>
+                <h3>Puspendra <span>vs</span> Chandrawati</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">03</span>
+                <h3>Sakshi <span>vs</span> Ashok</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">04</span>
+                <h3>Silpi <span>vs</span> Anup</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">05</span>
+                <h3>Amit Narayan <span>vs</span> Latasha Gautam</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">06</span>
+                <h3>Jitendra Kr. Singh <span>vs</span> Vimla</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">07</span>
+                <h3>Tannu <span>vs</span> Nitin</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">08</span>
+                <h3>Jyoti <span>vs</span> Kunal</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">09</span>
+                <h3>Ravishankar <span>vs</span> Nisha</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">10</span>
+                <h3>Nitika <span>vs</span> Sumit Chawal</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">11</span>
+                <h3>Rachna Singh <span>vs</span> Sachin</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">12</span>
+                <h3>Poonam <span>vs</span> Anuj Kumar</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">13</span>
+                <h3>Anshu <span>vs</span> Ajay Kumar</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">14</span>
+                <h3>Neha <span>vs</span> Rajan</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">15</span>
+                <h3>Imrana <span>vs</span> Salim</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">16</span>
+                <h3>Rajni <span>vs</span> Vikas</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">17</span>
+                <h3>Kasish <span>vs</span> Shivam</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">18</span>
+                <h3>Rukhsar <span>vs</span> Intezar</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">19</span>
+                <h3>Hemant <span>vs</span> Archana</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">20</span>
+                <h3>Jyotika <span>vs</span> Dharmendra Kumar</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">21</span>
+                <h3>Sneha Jain <span>vs</span> Rakesh Jain</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">22</span>
+                <h3>Pooja Jha <span>vs</span> Vikas Jha</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">23</span>
+                <h3>Manisha <span>vs</span> Love Tanwar</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">24</span>
+                <h3>Usha <span>vs</span> Bhushan</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">25</span>
+                <h3>Saveena <span>vs</span> Rahees Khan</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">26</span>
+                <h3>Pinki <span>vs</span> Surendra</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">27</span>
+                <h3>Anju <span>vs</span> Sunder</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">28</span>
+                <h3>Mohit <span>vs</span> Bhawana</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">29</span>
+                <h3>Mohit <span>vs</span> Shalu</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">30</span>
+                <h3>Rambha Singh <span>vs</span> Shivjeet Singh</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+              <article class="achievement-case">
+                <span class="achievement-number">31</span>
+                <h3>Shelly <span>vs</span> Abhishek</h3>
+                <span class="achievement-status">Litigation Withdrawal</span>
+              </article>
+
+            </div>
+          </section>
+
+          <div class="achievements-disclaimer">
+            <span aria-hidden="true">✳</span>
+            <p>
+              Each case involves individual circumstances. Litigation withdrawal
+              does not necessarily establish reconciliation or that a couple is
+              living together. Outcomes depend on the decisions of the people
+              involved. Names should be published only with appropriate consent.
+            </p>
+          </div>
+
+          <div class="achievements-cta">
+            <div>
+              <span class="card-label">EVERY CONVERSATION MATTERS</span>
+              <h2>A better way forward starts with listening.</h2>
+              <p>Explore our relationship guidance and coaching plans.</p>
+            </div>
+            <button class="button button-dark" data-view-link="appointment">
+              Book an appointment <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+        </section>
+
         <footer class="site-footer">
           <div class="footer-main">
 
