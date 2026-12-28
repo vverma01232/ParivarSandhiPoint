@@ -547,6 +547,46 @@ document
       "बुकिंग से पहले हमारी सेवाओं, अपॉइंटमेंट की शर्तों, रद्द करने की प्रक्रिया या निजता संबंधी नियमों के बारे में कोई सवाल हो तो कृपया हमें ईमेल करें।",
     "Email us": "हमें ईमेल करें",
 
+        // Achievements page
+    "ACHIEVEMENTS": "उपलब्धियाँ",
+    "Achievements": "उपलब्धियाँ",
+    "ACHIEVEMENTS": "उपलब्धियाँ",
+    "Achievements": "उपलब्धियाँ",
+    "Achievement": "उपलब्धियाँ",
+    "ACHIEVEMENT": "उपलब्धियाँ",
+    "LISTEN · UNDERSTAND · MOVE FORWARD":
+      "सुनें · समझें · आगे बढ़ें",
+    "A year of": "एक वर्ष की",
+    "meaningful progress.": "सार्थक प्रगति।",
+    "Every situation has its own story. These cases represent instances where communication and intervention were followed by litigation withdrawal during 2026.":
+      "हर परिस्थिति की अपनी कहानी होती है। ये मामले उन परिस्थितियों को दर्शाते हैं, जहाँ वर्ष 2026 में संवाद और हस्तक्षेप के बाद मुकदमे वापस लिए गए।",
+    "OUR 2026 RECORD": "2026 का हमारा रिकॉर्ड",
+    "Progress begins": "प्रगति की शुरुआत होती है",
+    "with a conversation.": "एक बातचीत से।",
+    "A record of 31 listed cases in which litigation withdrawal was reported following communication and intervention.":
+      "31 दर्ज मामलों का विवरण, जिनमें संवाद और हस्तक्षेप के बाद मुकदमे वापस लिए जाने की जानकारी मिली।",
+    "CASES LISTED": "दर्ज मामले",
+    "THE YEAR IN REVIEW": "वर्ष की उपलब्धियों पर एक नज़र",
+    "Cases & outcomes.": "मामले और परिणाम।",
+    "31 ENTRIES · 2026": "31 मामले · 2026",
+    "vs": "बनाम",
+    "Litigation Withdrawal": "मुकदमा वापस लिया गया",
+    "Each case involves individual circumstances. Litigation withdrawal does not necessarily establish reconciliation or that a couple is living together. Outcomes depend on the decisions of the people involved. Names should be published only with appropriate consent.":
+      "हर मामले की परिस्थितियाँ अलग होती हैं। मुकदमा वापस लिए जाने का अर्थ यह आवश्यक नहीं है कि दंपति के बीच सुलह हो गई है या वे साथ रहने लगे हैं। परिणाम संबंधित व्यक्तियों के निर्णयों पर निर्भर करते हैं। नाम केवल उचित सहमति प्राप्त होने पर ही प्रकाशित किए जाने चाहिए।",
+    "EVERY CONVERSATION MATTERS": "हर बातचीत मायने रखती है",
+    "A better way forward starts with listening.":
+      "बेहतर भविष्य की शुरुआत सुनने और समझने से होती है।",
+    "Explore our relationship guidance and coaching plans.":
+      "हमारे संबंध मार्गदर्शन और कोचिंग प्लान देखें।",
+    "View All Achievements": "सभी उपलब्धियाँ देखें",
+    "OUR ACHIEVEMENTS": "हमारी उपलब्धियाँ",
+    "Every step towards understanding matters.":
+      "समझ की ओर बढ़ाया गया हर कदम मायने रखता है。",
+    "LITIGATION WITHDRAWAL AFTER OUR COMMUNICATION":
+      "हमारे संवाद के बाद मुकदमा वापस लिया गया",
+    "Every resolved dispute represents a step towards understanding and a better way forward.":
+      "हर सुलझा हुआ विवाद समझ और बेहतर भविष्य की ओर एक कदम है。",
+
     // Footer
     "A space for understanding, communication, and healthier relationships.":
       "समझ, संवाद और बेहतर रिश्तों के लिए एक जगह।",
@@ -557,6 +597,8 @@ document
     "Phone": "फ़ोन",
     "Our Address": "हमारा पता",
     "49/5 Double Storey,": "49/5 डबल स्टोरी,",
+    "RDC Rajnagar,": "आरडीसी, राजनगर,",
+    "Ghaziabad, Uttar Pradesh 201002,": "गाज़ियाबाद, उत्तर प्रदेश 201002,",
     "Govindpuri, Modinagar,": "गोविंदपुरी, मोदीनगर,",
     "Ghaziabad, Uttar Pradesh 201204,": "गाज़ियाबाद, उत्तर प्रदेश 201204,",
     "India": "भारत",
@@ -706,7 +748,8 @@ document
         plans: "PLANS",
         appointment: "BOOK AN APPOINTMENT",
         services: "SERVICES & ABOUT",
-        policies: "POLICIES & TERMS"
+        policies: "POLICIES & TERMS",
+        achievements: "ACHIEVEMENTS"
       };
 
       const englishLabel = labels[viewId];
