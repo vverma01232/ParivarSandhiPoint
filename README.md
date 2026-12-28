@@ -27,3 +27,5 @@ The appointment interface is served by a Google Apps Script web app bound to the
 The booking form collects a UPI transaction reference and an optional JPG, PNG, or WebP screenshot (up to 3 MB). Screenshots remain private in Drive; payment is not automatically verified. The UPI QR does not include an amount, so customers enter the selected plan total shown in the form. Package totals are ₹2,799, ₹4,199, and ₹5,899, with no extra registration fee.
 
 The Google Form remains available for additional relationship intake. Its name field is labeled “Your name.” Coaching is not therapy, legal advice, or a guarantee of relationship outcomes.
+
+
